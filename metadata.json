@@ -1,0 +1,6 @@
+{
+  "name": "IndusHR — Indian Corporate HRMS Portal",
+  "description": "Corporate-blue Human Resource Management System for Indian enterprises with Employee Directory, CL/SL Leave Management, and 12% PF Payroll Sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
